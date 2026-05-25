@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="sr">
+	<head>
+		<title>BurgerZ - Burger majstori</title>
+        <meta name="description" content="Burger majstori restorana BurgerZ su tu da vam obezbe najukusnije burgere. Uz par klikova poručite burger ili nas posetite u našem restoranu."/>
+        
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Roboto+Condensed:ital,wght@1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+
+
+
+		<meta charset="utf-8" />
+		<link rel="stylesheet" type="text/css" href="css/style.css" />
+		<script src="https://kit.fontawesome.com/b2edcfc585.js" crossorigin="anonymous"></script>
+		<link rel="icon" href="icon.png">
+	</head>
+	 
+	<body style="background-color: rgb(240, 224, 201);">
+	
+	
+	<header>	
+		<div class="wrapper"> 
+			<div id="logo">
+				<a href="index.html"><h2 class="burgerZ">Burger<span class="redC">Z</span></h2></a>
+			</div>
+		
+		
+			<nav>
+            <div class="lista">
+				<ul>
+					<li>
+					<a href="index.html"><i class="fas fa-home"></i> Početna</a>
+					</li> 
+					<li><a href="galerija.html"><i class="fas fa-image"></i> Galerija </a></li> 
+					<li><a href="index.html#kontakt"><i class="fas fa-phone-square"></i> Kontakt  </a></li> 
+					<li> <a href="onama.html"><i class="fas fa-id-card"></i> Autor</a> </li> 
+					
+				</ul>
+            </div>
+				
+			
+			</nav>
+			
+			<div class="cleaner"></div>
+	
+		</div>
+
+	</header>
+    <div class="wrapper">
+    <div id="main6">
+      
+            <h1>Naručite</h1>
+            <form action="#">
+                <div class="frow">
+                    <div class="form-naslov">
+                        <h2>Kontakt informacija</h2>
+                        <!--Ovo definitivno nije mac donalds pozadina, nemoj da vas lazu-->
+                    </div>
+                    <div class="form-sadrzaj">
+                        <div class="opis"><h3>Ime i prezime</h3></div>
+                        <input type="text" name="fIme" id="fIme" placeholder="Ime" required/>
+                        <input type="text" name="fPrezime" id="fPrezime" placeholder="Prezime" required/>
+                        <div class="cleaner"></div>
+                        <div class="opis"><h3>Adresa</h3></div>
+                        <input type="text" name="fAdresa" id="fAdresa" placeholder="Adresa i broj ulice" required/>
+                        <div class="cleaner"></div>
+                        <input type="text" list="Op" id="fOpstina" placeholder="Opština" required/>
+                        <datalist id="Op">
+                            <option value="Čukarica"></option>
+                            <option value="Novi Beograd"></option>
+                            <option value="Palilula"></option>
+                            <option value="Rakovica"></option>
+                            <option value="Savski venac"></option>
+                            <option value="Voždovac"></option>
+                            <option value="Vračar"></option>
+                            <option value="Zemun"></option>
+                            <option value="Zvezdara"></option>
+                            <option value="Barajevo"></option>
+                            <option value="Grocka"></option>
+                        </datalist>
+                        <input type="text" name="fSprat" id="fSprat" placeholder="Sprat (opcionalno)"/>
+                        <input type="number" name="fBrojStana" id="fBrojStana" placeholder="Broj stana (opcionalno)"/>
+                        <div class="cleaner"></div>
+                        <div class="opis"><h3>Telefon i email</h3></div>
+                        <input type="tel" name="fTel" id="fTel" placeholder="Broj telefona" required/>
+                        <input type="email" name="fEmail" id="fEmail" placeholder="Email (opcionalno)"/>
+                        <div class="cleaner"></div>
+
+                    </div>
+                    <div class="cleaner"></div>
+                    <hr/>
+                </div>
+                <div class="frow">
+                    <div class="form-naslov">
+                        <h2>Porudžbina</h2>
+                    </div>
+                    <div class="form-sadrzaj">
+                        
+                        <div id="porudzbina-blok">
+                        
+                    
+                            
+                            <div class="labels1">
+                            <label for="odabirObroka">Obrok</label>
+                            </div>
+                            <select name="odabirObroka" id="odabirObroka" required>
+                                <option value="">Izaberite</option>
+                                <option value="1">Klasik</option>
+                                <option value="2">Dabl Klasik</option>
+                                <option value="3">Crni Džek</option>
+                                <option value="4">Švajcarska Pečurka</option>
+                                <option value="5">Čedar slanina</option>
+                                <option value="6">Južnozapadni BBQ</option>
+                                <option value="7">Čili Čiz Dog</option>
+                                <option value="8">Trakasta piletina</option>
+                                <option value="9">Goveđi čili</option>
+                                <option value="10">Hot Dog</option>
+                    
+                            </select>
+                            <div class="cleaner"></div>
+
+                            <div class="labels1">
+                            <label for="odabirPomfrita">Pomfrit</label>
+                            </div>
+                            <select name="odabirPomfrita" id="odabirPomfrita"  required>
+                                <option value="">Izaberite</option>
+                                <option value="BP">Bez pomfrita</option>
+                                <option value="ZP">Začinjen pomfrit</option>
+                                <option value="CP">Čili pomfrit sa sirom</option>
+                            </select>
+                        
+                            
+                             <label for="Reg" class="radiobtn">Regularni</label>
+                            <input type="radio" name="Velicina" id="Reg" value="reg" checked="checked"/>
+                            <label for="Reg" class="radiobtn">Veliki</label>
+                            <input type="radio" name="Velicina" id="Vel" value="vel"/>
+
+
+                            <div class="cleaner"></div>
+                            <div class="labels1">
+                            <label for="odabirPica">Piće</label></div>
+                            <select name="odabirPica" id="odabirPica" required>
+                                <option value="">Izaberite</option>
+                                <option value="P1">Bez pića</option>
+                                <option value="P2">Limunada</option>
+                                <option value="P3">Coca cola</option>
+                                <option value="P4">Sprite</option>
+                                <option value="P5">Vanilla milkšejk</option>
+                                <option value="P6">Čokoladni milkšejk</option>
+                            </select>
+                            
+                            <label for="Reg" class="radiobtn">0.33L</label>
+                            <input type="radio" name="rPica" id="pMal" value="pMal" checked="checked"/>
+                            <label for="Reg" class="radiobtn">0.5L</label>
+                            <input type="radio" name="rPica" id="pReg" value="pReg"/>
+                            <label for="Reg" class="radiobtn">0.75L</label>
+                            <input type="radio" name="rPica" id="pVel" value="pVel"/>
+                            <div class="cleaner"></div>
+                            <div class="labels1">
+                            <label for="SI">Specijalne instrukcije</label></div>
+                            <textarea name="SI" id="SI" cols="37" rows="3"></textarea>
+                            
+                            
+
+                        </div>
+                        <div class="cleaner"></div>
+                        <input type="reset" id="dodajBtn" name="dodajBtn" value="+ Nova porudžbina"/>
+
+
+                    </div>
+                    <div class="cleaner"></div>
+                    <hr/>
+                </div>
+                <div class="frow">
+
+
+                    <div class="form-naslov"><h2>Plaćanje</h2></div>
+                    <div class="form-sadrzaj">
+                        <h3>Da li plaćate sa kreditnom karticom ili na preuzimanju?</h3>
+
+                        <div id="greska"><p><i class="fa-solid fa-triangle-exclamation"></i>Trenutno nije moguće plaćanje sa karticom</p></div><!--Potreban je javascript, mislio sam da input type number moze da se limitira sa maxlength ili max atributima ali izgleda da to radi samo na stringovima ne na brojevima.Ostavio sam sta sam uradio ali sam disablovao inpute -->
+
+                        <label for="kred" class="pkk">Plaćam sa kreditnom karticom</label> 
+                        <input type="checkbox" name="kred" id="kred" disabled/>
+                        <div class="cleaner"></div>
+                        
+                        <input type="number" name="brojKred" id="brojKred" placeholder="Broj kreditne kartice"  disabled/>
+                        <input type="number" name="ExpDate" id="ExpDate" placeholder="MM/YY" disabled/>
+                        <input type="number" name="CV" id="CV" placeholder="CV" disabled/>
+                        <div class="cleaner"></div>
+                      
+                    </div>
+                </div>
+                
+
+                <div class="frow">
+                    
+                    <div class="form-sadrzaj"><input type="submit" value="Poruči" id="Submit" name="Submit"/></div>
+                    <div class="cleaner"></div>
+                </div>
+              
+
+
+
+            </form>
+
+
+
+       </div>
+
+    </div>
+
+    	
+	<footer>
+		<div class="wrapper">
+	
+		<div class="copyrightisocial">
+		
+			<div class="copyright">
+				<p> &#169;Nemanja Pavlović 129/18, Visoka ICT, 2023. godina</p>
+			</div>
+			<div class="telefon">
+				<p><i class="fas fa-phone-square"></i> 011 69123456  </p>
+			</div>
+			<div class="social">
+                <p>Zapratite nas</p>
+				<ul>
+					<li><a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a> </li> 
+					<li><a href="https://www.facebook.com/" target="_blank"> <i class="fab fa-facebook"></i></a></li> 
+					<li><a href="https://www.twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a></li> 
+					<li> <a href="sitemap.xml"><i class="fas fa-sitemap"></i></a> </li> 
+					<li> <a href="rss.xml"><i class="fas fa-rss"></i></a> </li> 
+				</ul>
+				
+			</div>
+			
+			
+		 
+	</div>
+	</div>
+	</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+<rss version="2.0">
+<channel>
+<title>BurgerZ</title>
+<link>https://quick-frozen-compen.000webhostapp.com/index.html</link>
+<description>Novosti u vezi naših novih burgera.</description>
+<item>
+<title>Akcija 2 klasik burgera</title>
+<description>U odredjenom periodu kupi 2 klasik burgera i dobijas treći besplatno.</description>
+<link>https://quick-frozen-compen.000webhostapp.com/meni.html</link>
+</item>
+<item>
+<title>Hot dogovi sa 100% junećim mesom</title>
+<description>Od sad imamo i hot dogove sa 100% junećim mesom u nasoj ponudi. Poruči odmah!</description>
+<link>https://quick-frozen-compen.000webhostapp.com/zakazite.html</link>
+</item>
+</channel>
+</rss>

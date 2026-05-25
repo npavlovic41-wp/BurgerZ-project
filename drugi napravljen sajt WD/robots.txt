@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /meni.html
+Disallow: /galerija.html
+Allow: /index.html
+Disallow: /onama.html
+Allow: /porucite.html
+
+Sitemap: https://quick-frozen-compen.000webhostapp.com/sitemap.xml
